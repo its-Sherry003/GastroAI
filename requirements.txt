@@ -1,5 +1,6 @@
 tensorflow==2.15.0
-gradio==4.44.0
+gradio==4.44.1
+huggingface_hub==0.23.0
 numpy==1.26.4
 Pillow==10.4.0
 matplotlib==3.9.2
