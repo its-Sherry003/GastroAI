@@ -21,7 +21,7 @@ from PIL import Image
 # ─────────────────────────────────────────────────────────────
 MODELS_DIR       = "./models"
 COLON_MODEL_PATH = os.path.join(MODELS_DIR, "model2_efficientnetb0_colon_best.keras")
-GI_MODEL_PATH    = os.path.join(MODELS_DIR, "model6_densenet121_gi_best.keras")
+GI_MODEL_PATH    = os.path.join(MODELS_DIR, "model5_resnet50_gi_best.keras")
 
 COLON_LABELS     = ["Adenocarcinoma", "Normal"]
 GI_LABELS        = ["Normal", "Ulcerative Colitis", "Polyps"]
